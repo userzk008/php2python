@@ -290,7 +290,84 @@ Python 对"不存在"的态度是**立刻崩溃**，不会静默通过。这是�
 
 ### 四、Python 独有的优势
 
-#### 列表推导式：替代 array_map + array_filter
+#### 列表推导式：从 PHP 老手视角彻底搞懂
+
+列表推导式是 Python 最优雅的特性之一，PHP 没有对应语法。很多 PHP 程序员初次看到会觉得"这什么鬼"，但一旦掌握就再也回不去了。
+
+**核心一句话：列表推导式就是把 for 循环压缩成一行。**
+
+##### 语法拆解：固定格式，三个部分
+
+```python
+# 固定格式，三个部分：
+[表达式 for 变量 in 可迭代对象]
+
+# 等价于：
+结果 = []
+for 变量 in 可迭代对象:
+    结果.append(表达式)
+```
+
+##### 从 for 循环到推导式，一步步看
+
+```python
+prices = [100, 200, 350, 500]
+
+# 第一步：普通 for 循环（PHP 老手最熟悉的方式）
+discounted = []
+for p in prices:
+    discounted.append(p * 0.8)
+
+# 第二步：压缩成推导式
+discounted = [p * 0.8 for p in prices]
+# 结果：[80.0, 160.0, 280.0, 400.0]
+```
+
+**对照关系：**
+- `p * 0.8` → 原来的 `append()` 里的表达式
+- `for p in prices` → 原来的 for 循环头
+- 外面的 `[]` → 表示结果是列表
+
+##### 加条件（if）：过滤 vs 变换
+
+这是最容易搞混的地方，记住一个原则：**`if` 的位置决定它是过滤还是变换。**
+
+```python
+# 过滤：只保留价格大于 200 的
+expensive = [p for p in prices if p > 200]
+# 结果：[350, 500]
+
+# 变换：大于 200 打 8 折，否则原价
+result = [p * 0.8 if p > 200 else p for p in prices]
+# 结果：[100, 200, 280.0, 400.0]
+```
+
+**顺序对比：**
+```python
+# if 在 for 后面 → 过滤（去掉不想要的）
+[p for p in prices if p > 200]            # [350, 500]
+
+# if-else 在 for 前面 → 变换（保留所有，但改值）
+[p * 0.8 if p > 200 else p for p in prices]  # [100, 200, 280.0, 400.0]
+```
+
+##### 实用速记公式
+
+```python
+# 1. 映射（对每个元素做变换）
+[表达式 for x in 列表]
+
+# 2. 过滤（只保留满足条件的）
+[x for x in 列表 if 条件]
+
+# 3. 映射 + 过滤
+[表达式 for x in 列表 if 条件]
+
+# 4. 条件变换（满足条件用 X，否则用 Y）
+[X if 条件 else Y for x in 列表]
+```
+
+##### PHP 对比
 
 ```python
 products = [
@@ -310,6 +387,49 @@ expensive = [p for p in products if p["price"] > 300]
 # 组合：筛选 + 转换一步到位
 names_of_expensive = [p["name"] for p in products if p["price"] > 300]
 # ["假发B"]
+```
+
+##### 学习技巧：写不出来就先写 for 循环
+
+如果你不确定推导式怎么写，**先写完整的 for 循环，再压缩**：
+
+```python
+# 第一步：先写完整的 for 循环
+result = []
+for p in products:
+    if p["price"] > 300:
+        result.append(p["name"].upper())
+
+# 第二步：对照模板塞进去
+# 模板：[表达式 for x in 列表 if 条件]
+result = [p["name"].upper() for p in products if p["price"] > 300]
+```
+
+先写出来再说，不用逼自己一步到位。写多了自然就记住了。
+
+##### 更多实战例子
+
+```python
+# 提取字典列表中的某个字段
+products = [
+    {"name": "假发A", "price": 299},
+    {"name": "假发B", "price": 459},
+]
+names = [p["name"] for p in products]
+# ["假发A", "假发B"]
+
+# 生成序号列表
+numbers = [i * 10 for i in range(1, 6)]
+# [10, 20, 30, 40, 50]
+
+# 字符串处理
+words = ["hello", "world", "python"]
+upper_words = [w.upper() for w in words]
+# ["HELLO", "WORLD", "PYTHON"]
+
+# 嵌套推导式（生成二维列表）
+matrix = [[i * j for j in range(1, 4)] for i in range(1, 4)]
+# [[1, 2, 3], [2, 4, 6], [3, 6, 9]]
 ```
 
 #### with 语句：自动管理资源
