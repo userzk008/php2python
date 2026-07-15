@@ -1,13 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191110102MACQD9K64018705
-    ProduceID: 7625947169182335247-data_volume/files/所有对话/主对话/Python5天速成/发布文章/Day2-HTTP请求与JSON处理.md
-    ReservedCode1: ""
-    ContentPropagator: 001191110102MACQD9K64028705
-    PropagateID: 2056527926014187#1784093335924
-    ReservedCode2: ""
----
 # PHP 程序员的 Python 5 天速成指南 | Day 2：HTTP 请求与 JSON 处理
 
 > 写给有 3-5 年+ PHP 经验、想快速上手 Python 的程序员。不教基础编程概念，只讲 PHP 到 Python 的关键差异和避坑指南。
@@ -500,4 +490,3 @@ Day 2 就到这里。如果你也是 PHP 转 Python，欢迎在评论区聊聊�
 
 ---
 
-> 本内容由 Coze AI 生成，请遵循相关法律法规及《人工智能生成合成内容标识办法》使用与传播。
