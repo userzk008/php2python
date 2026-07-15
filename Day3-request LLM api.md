@@ -1,13 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191110102MACQD9K64018705
-    ProduceID: 7625947169182335247-data_volume/files/所有对话/主对话/Python5天速成/发布文章/Day3-10行代码接入AI大模型.md
-    ReservedCode1: ""
-    ContentPropagator: 001191110102MACQD9K64028705
-    PropagateID: 2056527926014187#1784096211204
-    ReservedCode2: ""
----
 # PHP 程序员的 Python 5 天速成指南 | Day 3：10 行代码接入 AI 大模型
 
 > 写给有 3-5 年+ PHP 经验、想快速上手 Python 的程序员。不教基础编程概念，只讲 PHP 到 Python 的关键差异和避坑指南。
@@ -743,5 +733,3 @@ Day 3 就到这里。今天的内容是 Python 在 AI 时代最有价值的能�
 *作者是 10 年 PHP 开发者，正在转型 Python + AI 方向。本系列是个人学习笔记，如有错误欢迎指正。*
 
 ---
-
-> 本内容由 Coze AI 生成，请遵循相关法律法规及《人工智能生成合成内容标识办法》使用与传播。
