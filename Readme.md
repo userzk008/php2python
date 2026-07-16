@@ -1,13 +1,4 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191110102MACQD9K64018705
-    ProduceID: 7625947169182335247-data_volume/files/所有对话/主对话/Python5天速成/README.md
-    ReservedCode1: ""
-    ContentPropagator: 001191110102MACQD9K64028705
-    PropagateID: 2056527926014187#1784166561968
-    ReservedCode2: ""
----
+
 # PHP 程序员的 Python 5 天速成指南
 
 > 写给有 3 年+ PHP 经验、想快速上手 Python 的程序员。不教基础编程概念，只讲 PHP 到 Python 的关键差异和避坑指南。
@@ -107,10 +98,9 @@ AIGC:
 
 ## 📄 License
 
-本系列文章采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 协议发布。
+本系列文章由我构思、AI 辅助生成，本人对内容负责，采用 [MIT] 协议发布。
 
 欢迎转载和分享，转载请注明出处。
 
 ---
 
-> 本内容由 Coze AI 生成，请遵循相关法律法规及《人工智能生成合成内容标识办法》使用与传播。
