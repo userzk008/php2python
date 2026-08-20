@@ -23,7 +23,7 @@
 
 ## 📅 系列目录
 
-### [Day 1：语法速通 + 转型避坑](./Day1-PHP程序员的Python转型指南.md)
+### [Day 1：语法速通 + 转型避坑](./Day1-PHP%20to%20Python.md)
 
 从 PHP 视角快速过一遍 Python 核心语法，重点讲差异点。
 
@@ -36,7 +36,7 @@
 - 模块与包：`import` 的那些事
 - 文件操作与异常处理
 
-### [Day 2：HTTP 请求 + JSON 处理](./Day2-HTTP请求与JSON处理.md)
+### [Day 2：HTTP 请求 + JSON 处理](./Day2-HTTP%20&%20JSON.md)
 
 让 Python 联网。学会发 HTTP 请求、处理 JSON、调用第三方 API。
 
@@ -46,7 +46,7 @@
 - 错误处理：timeout、异常捕获
 - 实战练习：天气查询、价格监控、批量生成产品 JSON
 
-### [Day 3：10 行代码接入 AI 大模型](./Day3-10行代码接入AI大模型.md)
+### [Day 3：10 行代码接入 AI 大模型](./Day3-request%20LLM%20api.md)
 
 用 Python 调用大模型 API，完成文本对话、产品描述生成、结构化输出等任务。
 
@@ -58,7 +58,7 @@
 - 错误处理与费用控制
 - 实战练习：产品描述生成器、批量生成、简易聊天机器人
 
-### [Day 4：FastAPI 搭建 API 服务（待更新）]
+### [Day 4：FastAPI 搭建 API 服务](./Day4-FastAPI.md)
 
 把你的 Python 脚本变成 Web 服务，对外提供 API。
 
@@ -68,7 +68,7 @@
 - Swagger 文档自动生成
 - 实战：把 Day 3 的 AI 对话封装成 API 服务
 
-### [Day 5：综合实战（待更新）]
+### [Day 5：综合实战](./Day5-practical%20combat.md)
 
 把前 4 天的知识串起来，做一个完整的项目。
 

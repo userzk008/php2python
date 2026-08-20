@@ -1358,12 +1358,10 @@ uvicorn main:app --reload --port 8000
 5. **Python 进程常驻内存**：模块级变量不像 PHP 每次请求重建，而是进程启动时初始化一次，所有请求共享
 6. **类型注解不是强制的**：Python 的 `-> dict` 只是提示，不像 PHP 的返回类型声明会强制校验
 
-### 接下来做什么
+### 可以访问 github 查看完整代码
 
-1. 把这个项目跑起来，用你自己的产品数据试试
-2. 加 LoRA、加图生图、对接电商平台，改成你需要的样子
-3. 把代码放到 GitHub，作为你转型 Python/AI 方向的作品集项目
-4. 开始投简历——你已经有了一个完整的 AI 应用项目经验
+1. github     https://gitee.com/super_car/php2python
+2. gitee      https://gitee.com/super_car/php2python
 
 > 🏆 **5 天速成，搞定。** 你已经具备了用 Python + AI 解决实际业务问题的能力。剩下的就是多写多练，把这套能力变成肌肉记忆。PHP 给了你扎实的工程底子，Python + AI 给了你新的武器。两者结合，你比纯 Python 新手更有工程经验，比纯 PHP 开发者多了 AI 能力——这就是你的竞争力。
 
